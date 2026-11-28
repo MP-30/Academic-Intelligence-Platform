@@ -156,3 +156,6 @@ cython_debug/
 !.env.aws.example
 tests/evals/results-*.json
 tests/evals/baseline.json
+
+interview.md
+refinement.md
