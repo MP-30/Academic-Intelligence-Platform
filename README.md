@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/MP-30/Academic-Intelligence-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/MP-30/Academic-Intelligence-Platform/actions/workflows/ci.yml)
 [![Python 3.14](https://img.shields.io/badge/python-3.14-blue.svg)](https://www.python.org/downloads/)
+[![M8ven Score](https://m8ven.ai/badge/mcp/mp-30/academic-intelligence-platform)](https://m8ven.ai/mcp/mp-30/academic-intelligence-platform?s=readme)
+
 
 RAG application that answers questions over academic PDFs with page citations. A Strands agent uses MCP tools over streamable HTTP to search private documents and the web. Rolling summaries bound conversation history, and a RAGAS suite evaluates answer quality.
 
@@ -676,4 +678,4 @@ The original deployment estimate was approximately **$63/month** for ECS tasks, 
 
 ## License
 
-A license file has not been added to this repository.
+This project is licensed under the [MIT License](./LICENSE).
