@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/MP-30/Academic-Intelligence-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/MP-30/Academic-Intelligence-Platform/actions/workflows/ci.yml)
 [![Python 3.14](https://img.shields.io/badge/python-3.14-blue.svg)](https://www.python.org/downloads/)
+
 [![M8ven Score](https://m8ven.ai/badge/mcp/mp-30-academic-intelligence-platform-4vc8gs)](https://m8ven.ai/mcp/mp-30-academic-intelligence-platform-4vc8gs?s=readme)
 
 
